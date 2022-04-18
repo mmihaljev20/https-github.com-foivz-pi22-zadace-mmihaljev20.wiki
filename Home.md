@@ -4,56 +4,56 @@
 # 1. Uvod
 
 ## 1.1. Svrha
--	Specificirati zahtjeve softvera  za evidentiranje tehničke opreme i licenci u vlasništvu fakulteta
--	Programeri, testeri, softverski arhitekti (studenti), naručitelj (nastavnici kolegija)
+Specificirati zahtjeve softvera  za evidentiranje tehničke opreme i licenci u vlasništvu fakulteta.
+Dokument je namijenjen za čitati i razumijeti  programerima, testerima, softverskim arhitektima (studentima) i naručiteljima (nastavnicima kolegija).
 
 ## 1.2. Opseg
--	Rješenje se bavi na zahtjev fakulteta
--	Upotrebljavati će se softversko rješenje u kontekstu evidencije opreme
--	Novo softversko rješenje za evidenciju opreme
--	Potpuno novo rješenje
--	Softver će raditi: evidenciju zaprimljene tehničke opreme, podaci o opremi, rezervacija opreme
--	Softver neće bilježiti moguću oštećenu opremu pri povratku posudbe 
--	Prednosti: brža evidencija posuđene tehničke opreme i osobe koja ju je posudila, rezervacija, kontrolirani unos podataka i izvještaji…
+Rješenje se bavi na zahtjev fakulteta.
+Upotrebljavati će se softversko rješenje u kontekstu evidencije opreme.
+Naziv softverskog rješenja koji će se u ostatku dokumenta upotrebljavati je "Novo softversko rješenje za evidenciju opreme".
+Radi se o potpuno novom softverskom rješenju.
+Softver će raditi: evidenciju zaprimljene tehničke opreme, podaci o opremi, rezervacija opreme.
+Softver neće bilježiti moguću oštećenu opremu pri povratku posudbe.
+Prednosti softvera: brža evidencija posuđene tehničke opreme i osobe koja ju je posudila, rezervacija, kontrolirani unos podataka i izvještaji…
 
 
 ## 1.3. Definicije,akronimi i skracenice
--	Način korištenja opreme ( misli se na razlog posudbe )
+Način korištenja opreme ( misli se na razlog posudbe ).
 
 ## 1.4. Reference
-- IEEE Recommended Practice for Software Requirements Specifications
--	Specifikacija zahtjeva fakulteta
+IEEE Recommended Practice for Software Requirements Specifications.
+Specifikacija zahtjeva fakulteta.
 
 ## 1.5. Struktura dokumenta
--	U drugom poglavlju se nalazi sadržaj budućeg softverskog rješenja…
--	U trećem poglavlju unosimo funkcionalne zahtjeve…
--	U četvrtom poglavlju upisujemo nefunkcionalne zahtjeve 
--	U petom poglavlju se nalazi skica sučelja softvera
+U drugom poglavlju se nalazi sadržaj budućeg softverskog rješenja…
+U trećem poglavlju unosimo funkcionalne zahtjeve…
+U četvrtom poglavlju upisujemo nefunkcionalne zahtjeve.
+U petom poglavlju se nalazi skica sučelja softvera.
 
 # 2. OPĆENITI OPIS
 
 ## 2.1. Perspektiva prozvoda
--	Samostalno rješenje
--	Ima interakciju i povezanost sa Moodle sustavom
--	Nema izravne interakcije sa hardverom ili komunikacijskim uređajima
+Ovo softversko rješenje je potpuno samostalno rješenje.
+Ima interakciju i povezanost sa Moodle sustavom.
+Nema izravne interakcije sa hardverom ili komunikacijskim uređajima.
 
 ## 2.2. Funkcije proizvoda
--	Ograničavanje pristupa evidenciji
--	Evidentiranje i unos jedinstvenog identifikatora zaprimljene opreme i osobe odgovorne za nabavu te opreme
--	Pregledavanje registra opreme te način korištenja
--	Rezervacija opreme
--	Evidencija posudbe
--	Pregled statističkih podataka 
--	Slanje notifikacija o opremi
--	Pregled i zapis izvora financiranja
+Ograničavanje pristupa evidenciji.
+Evidentiranje i unos jedinstvenog identifikatora zaprimljene opreme i osobe odgovorne za nabavu te opreme.
+Pregledavanje registra opreme te način korištenja.
+Rezervacija opreme.
+Evidencija posudbe.
+Pregled statističkih podataka.
+Slanje notifikacija o opremi.
+Pregled i zapis izvora financiranja.
 
 ## 2.3. Karakteristike korisnika
--	Zaposlenici fakulteta (Nastavnici) – svi nastavnici imaju istu razinu dozvola 
--	Studenti – samo odobrenjem fakulteta ili nastavnika su u mogućnosti korištenju
+Zaposlenici fakulteta (Nastavnici) – svi nastavnici imaju istu razinu dozvola.
+Studenti – samo odobrenjem fakulteta ili nastavnika su u mogućnosti korištenju.
 
 ## 2.4. Ogranicenja
--	Treba voditi računa o GDPR odrednicama
--	Izvođač je obavezan koristiti vodopadni model u razvoju softvera
+Treba voditi računa o GDPR odrednicama.
+Izvođač je obavezan koristiti vodopadni model u razvoju softvera.
 
 # 3. FUNKCIONALNI ZAHTJEVI
 | *Identifikator* | FZ-1 |
