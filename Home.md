@@ -144,10 +144,11 @@ Nema dodatnih nefunkcionalnih zahtjeva
 # 5. SKICE ZASLONA
 
 ## 5.1. Log in zaslon
-![Log In zaslon](https://github.com/foivz/pi22-zadace-mmihaljev20/files/8316449/2022_03_21.15_57.Office.Lens.pdf)
+![2022_03_21 17_54 Office Lens](https://user-images.githubusercontent.com/100624173/163885274-2366c575-34d1-46de-a7c0-517c3082cd7d.jpg)
 
 ## 5.2. Zaslon za rezervaciju opreme
-![Zaslon za rezervaciju opreme](https://github.com/foivz/pi22-zadace-mmihaljev20/files/8316450/2022_03_21.15_57.Office.Lens.1.pdf)
+![2022_03_21 17_55 Office Lens](https://user-images.githubusercontent.com/100624173/163885314-f75052ed-93f4-4f23-aa51-f374640e63dc.jpg)
 
 ## 5.3. Zaslon za evidenciju opreme
-![Zaslon za evidenciju opreme](https://github.com/foivz/pi22-zadace-mmihaljev20/files/8316452/2022_03_21.15_58.Office.Lens.pdf)
+![2022_03_21 17_56 Office Lens](https://user-images.githubusercontent.com/100624173/163885338-139abecd-ce91-4629-80c6-1f81b3cc7c9e.jpg)
+
