@@ -121,7 +121,7 @@ Izvođač je obavezan koristiti vodopadni model u razvoju softvera.
 | *Izvor* | Zaposlenici fakulteta |
 
 ## 3.1. Dinamika realizacije zahtjeva(engl. Apportioning of requirements)
--	U inicijalnu verziju softvera ulaze funkcionalni zahtjevi FZ-1, FZ-2, FZ-3, FZ-5, FZ-7
+U inicijalnu verziju softvera ulaze funkcionalni zahtjevi FZ-1, FZ-2, FZ-3, FZ-5, FZ-7.
 
 # 4. NEFUNKCIONALNI ZAHTJEVI
 
