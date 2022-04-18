@@ -58,7 +58,7 @@ Izvođač je obavezan koristiti vodopadni model u razvoju softvera.
 # 3. FUNKCIONALNI ZAHTJEVI
 | *Identifikator* | FZ-1 |
 | --- | --- |
-| *Zahtjev* | Ograničavanje pristupa evidenciji |
+| *Zahtjev* | Sustav će omogućiti ograničavanje pristupa evidenciji |
 | *Obrazlozenje* | Sustav radi sa važnim podacima stoga treba omogućiti pristup samo ovlaštenim osobama na upotrebu (čitanje/uređivanje/korištenje) |
 | *Nacin provjere* | Pokušaj pristupa sustavu sa odgovarajućim korisničkim podacima rezultira uspjehu pristupa, pokušaj pristupa sa neodgovarajućim korisničkim pristupom rezultira neuspjehu |
 | *Prioritet[1-5]* | 1 |
@@ -66,15 +66,15 @@ Izvođač je obavezan koristiti vodopadni model u razvoju softvera.
 
 | *Identifikator* | FZ-2 |
 | --- | --- |
-| *Zahtjev* | Evidentiranje i unos jedinstvenog identifikatora zaprimljene opreme i osobe odgovorne za nabavu te opreme |
-| *Obrazlozenje* | Sustav će omogućiti evidenciju zaprimljene opreme, unos podataka i pregled osobe odgovorne za nabavu te opreme |
+| *Zahtjev* | Sustav će omogućiti evidenciju zaprimljene opreme, unos podataka i pregled osobe odgovorne za nabavu te opreme |
+| *Obrazlozenje* | Evidentiranje i unos jedinstvenog identifikatora zaprimljene opreme i osobe odgovorne za nabavu te opreme |
 | *Nacin provjere* | Ručno upisani podaci opreme trebaju biti trajno pohranjeni u bazu podataka i dostupni na uvid isto kao i odgovorna osoba |
 | *Prioritet[1-5]* | 2 |
 | *Izvor* | Zaposlenici fakulteta |
 
 | *Identifikator* | FZ-3 |
 | --- | --- |
-| *Zahtjev* | Pregledavanje registra opreme te način korištenja |
+| *Zahtjev* | Sustav će omogućiti pregledavanje registra opreme |
 | *Obrazlozenje* | Sustav će omogućiti pregledavanje registra opreme (slobodne i trenutno zauzete) i razlog posudbe te opreme |
 | *Nacin provjere* | Već prije uneseni podaci opreme i bilješke moraju biti mogući na uvid  |
 | *Prioritet[1-5]* | 3 |
@@ -82,7 +82,7 @@ Izvođač je obavezan koristiti vodopadni model u razvoju softvera.
 
 | *Identifikator* | FZ-4 |
 | --- | --- |
-| *Zahtjev* | Rezervacija opreme |
+| *Zahtjev* | Sustav će omogućiti rezervirati opremu |
 | *Obrazlozenje* | Sustav će omogućiti rezervaciju opreme za određeno razdoblje  |
 | *Nacin provjere* | Ispravna i omogućena rezervacija određene opreme |
 | *Prioritet[1-5]* | 4 |
@@ -90,7 +90,7 @@ Izvođač je obavezan koristiti vodopadni model u razvoju softvera.
 
 | *Identifikator* | FZ-5 |
 | --- | --- |
-| *Zahtjev* | Evidencija posudbe |
+| *Zahtjev* | Sustav će omogućiti evidenciju posudbe |
 | *Obrazlozenje* | Sustav će omogućiti detaljnu evidenciju slobodne i zauzete opreme . |
 | *Nacin provjere* | Prethodno pohranjeni podaci u bazi podataka moraju biti dostupni na uvid |
 | *Prioritet[1-5]* | 3 |
@@ -98,7 +98,7 @@ Izvođač je obavezan koristiti vodopadni model u razvoju softvera.
 
 | *Identifikator* | FZ-6 |
 | --- | --- |
-| *Zahtjev* | Pregled statističkih podataka  |
+| *Zahtjev* | Sustav će omogućiti pregled statističkih podataka  |
 | *Obrazlozenje* | Pregled statističkih podataka o količini upotrebljivosti pojedine opreme |
 | *Nacin provjere* | Ispravnost grafova na temelju prije unesenih podataka |
 | *Prioritet[1-5]* | 3 |
@@ -106,7 +106,7 @@ Izvođač je obavezan koristiti vodopadni model u razvoju softvera.
 
 | *Identifikator* | FZ-7 |
 | --- | --- |
-| *Zahtjev* | Slanje notifikacija o opremi |
+| *Zahtjev* | Sustav će omogućiti slanje notifikacija o opremi |
 | *Obrazlozenje* | Vrlo malen broj zaposlenika je svjesna da oprema postoji, stoga će sustav omogućiti slanje obavijesti korisnicima o postojećoj opremi |
 | *Nacin provjere* | Pokušaj slanje poruke korisnicima (zaposlenicima fakulteta) |
 | *Prioritet[1-5]* | 4 |
@@ -114,10 +114,10 @@ Izvođač je obavezan koristiti vodopadni model u razvoju softvera.
 
 | *Identifikator* | FZ-8 |
 | --- | --- |
-| *Zahtjev* | Pregled i zapis izvora financiranja |
-| *Obrazlozenje* | Evidencija i zapis o mogućim izvorima financiranja opreme te budućem predviđanju budžeta |
-| *Nacin provjere* | Ručno uneseni izvori financiranja moraju biti trajno pohranjeni u bazu podataka  |
-| *Prioritet[1-5]* | 4 |
+| *Zahtjev* | Sustav će omogućiti pregled lokacije posuđene opreme |
+| *Obrazlozenje* | U slučaju hitnog povratka opreme ili pronalaženja te određene opreme, sustav će omogućiti pregled lokacije kabineta, laboratorija ili dvorane u kojoj se ta oprema nalazi  |
+| *Nacin provjere* | Ručno upisani podaci lokacija opreme trebaju biti trajno pohranjeni u bazu podataka i dostupni na uvid |
+| *Prioritet[1-5]* | 3 |
 | *Izvor* | Zaposlenici fakulteta |
 
 ## 3.1. Dinamika realizacije zahtjeva(engl. Apportioning of requirements)
